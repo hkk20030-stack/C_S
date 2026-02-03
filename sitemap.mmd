@@ -1,0 +1,20 @@
+graph TD
+    subgraph تدفق المستخدم في مجلة الأمن السيبراني
+        A[index.html: تسجيل الدخول / إنشاء حساب]
+        B(pages/articles.html: الصفحة الرئيسية للمقالات)
+        C[عرض تفاصيل المقالة]
+        D[الخروج من الموقع]
+
+        A -- تسجيل دخول ناجح --> B
+        A -- إنشاء حساب ناجح --> B
+        B -- البحث والتصفية --> B
+        B -- النقر على مقالة --> C
+        B -- تسجيل خروج --> A
+        A -- إغلاق المتصفح --> D
+        B -- إغلاق المتصفح --> D
+    end
+
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style B fill:#ccf,stroke:#333,stroke-width:2px
+    style C fill:#ffc,stroke:#333,stroke-width:2px
+    style D fill:#ccc,stroke:#333,stroke-width:2px

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مركز التهديدات - مجلة الأمن السيبراني</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/threat-hub.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-nav">
+                <span class="logo-icon">🔐</span>
+                <span class="logo-text">مجلة الأمن السيبراني</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="articles.html">المقالات</a></li>
+                <li><a href="threat-hub.html" class="active">مركز التهديدات</a></li>
+                <li><a href="#categories">التصنيفات</a></li>
+                <li><a href="#about">عن المجلة</a></li>
+            </ul>
+            <div class="user-menu">
+                <span id="userName">مرحباً بك</span>
+                <button id="logoutBtn" class="btn-logout">تسجيل خروج</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="threat-hub-container">
+        <!-- رأس الصفحة -->
+        <div class="threat-header">
+            <h1>⚠️ مركز التهديدات المباشرة</h1>
+            <p>مراقبة حية للتهديدات السيبرانية والإحصائيات الأمنية العالمية</p>
+            <div class="last-update">آخر تحديث: <span id="updateTime">الآن</span></div>
+        </div>
+
+        <!-- لوحة الإحصائيات -->
+        <div class="stats-dashboard">
+            <div class="stat-card">
+                <div class="stat-icon">🔴</div>
+                <div class="stat-content">
+                    <div class="stat-number" id="threatLevel">85%</div>
+                    <div class="stat-label">مستوى التهديد العالمي</div>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🚨</div>
+                <div class="stat-content">
+                    <div class="stat-number" id="activeThreats">1,247</div>
+                    <div class="stat-label">تهديدات نشطة</div>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">💻</div>
+                <div class="stat-content">
+                    <div class="stat-number" id="attackedSystems">523</div>
+                    <div class="stat-label">أنظمة تحت الهجوم</div>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🛡️</div>
+                <div class="stat-content">
+                    <div class="stat-number" id="blockedAttacks">89%</div>
+                    <div class="stat-label">الهجمات المحبوطة</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- خريطة التهديدات -->
+        <div class="threat-map-section">
+            <h2>خريطة التهديدات العالمية</h2>
+            <div class="threat-map">
+                <div class="map-header">
+                    <span class="map-legend">
+                        <span class="legend-item"><span class="legend-dot high"></span> تهديد عالي</span>
+                        <span class="legend-item"><span class="legend-dot medium"></span> تهديد متوسط</span>
+                        <span class="legend-item"><span class="legend-dot low"></span> تهديد منخفض</span>
+                    </span>
+                </div>
+                <div class="threat-regions" id="threatRegions">
+                    <!-- المناطق سيتم إضافتها بواسطة JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- أنواع التهديدات الشائعة -->
+        <div class="threat-types-section">
+            <h2>أكثر التهديدات شيوعاً اليوم</h2>
+            <div class="threat-types-grid" id="threatTypesGrid">
+                <!-- أنواع التهديدات سيتم إضافتها بواسطة JavaScript -->
+            </div>
+        </div>
+
+        <!-- نصائح الأمان السريعة -->
+        <div class="security-tips-section">
+            <h2>نصائح الأمان السريعة</h2>
+            <div class="tips-carousel" id="tipsCarousel">
+                <!-- النصائح سيتم إضافتها بواسطة JavaScript -->
+            </div>
+            <div class="carousel-controls">
+                <button id="prevTip" class="carousel-btn">← السابق</button>
+                <button id="nextTip" class="carousel-btn">التالي →</button>
+            </div>
+        </div>
+
+        <!-- الأحداث الأمنية الأخيرة -->
+        <div class="security-events-section">
+            <h2>الأحداث الأمنية الأخيرة</h2>
+            <div class="events-timeline" id="eventsTimeline">
+                <!-- الأحداث سيتم إضافتها بواسطة JavaScript -->
+            </div>
+        </div>
+
+        <!-- تنبيهات مهمة -->
+        <div class="alerts-section">
+            <h2>تنبيهات مهمة</h2>
+            <div class="alerts-container" id="alertsContainer">
+                <!-- التنبيهات سيتم إضافتها بواسطة JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 مجلة الأمن السيبراني. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="../js/threat-hub.js"></script>
+</body>
+</html>
